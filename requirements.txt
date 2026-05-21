@@ -1,2 +1,2 @@
 discord.py==1.6.0
-nltk==3.5
+nltk==3.9.4
